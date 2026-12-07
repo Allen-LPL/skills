@@ -1,0 +1,7 @@
+<AppiumAUT>
+  <XCUIElementTypeWebView visible="false"><XCUIElementTypeButton visible="true" enabled="true" label="满意"/></XCUIElementTypeWebView>
+  <XCUIElementTypeWebView visible="true">
+    <XCUIElementTypeStaticText visible="true" label="服务清楚吗？"/>
+    <XCUIElementTypeButton visible="true" enabled="true" label="满意"/>
+  </XCUIElementTypeWebView>
+</AppiumAUT>
