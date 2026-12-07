@@ -11,6 +11,7 @@
 
 | Skill | 用途 |
 |---|---|
+| [`ios-questionnaire-automation`](ios-questionnaire-automation/SKILL.md) | 在 macOS 上通过 USB 操作已授权的 iPhone 问卷；包含浙里办案例、提交确认和离线演练。 |
 | [`website-demo-video`](website-demo-video/SKILL.md) | 录制真实网站操作并制作带镜头、聚焦遮罩、旁白和字幕的动态讲解视频。 |
 
 ### 安装
@@ -57,6 +58,7 @@ in its own directory and uses `SKILL.md` as its entry point.
 
 | Skill | Purpose |
 |---|---|
+| [`ios-questionnaire-automation`](ios-questionnaire-automation/SKILL.md) | Operate authorized iPhone questionnaires over USB on macOS, with submission controls and an offline 浙里办 case study. |
 | [`website-demo-video`](website-demo-video/SKILL.md) | Record real website interactions and produce narrated demos with camera moves, focus masks, voice-over, and subtitles. |
 
 ### Installation
